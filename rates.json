@@ -1,13 +1,13 @@
 {
   "success": true,
-  "updatedAt": "2026-12-17T15:25:18.089Z",
+  "updatedAt": "2026-12-17T19:51:42.081Z",
   "usdtPHP": 64.09,
-  "wemixUSDT": 0.117,
+  "wemixUSDT": 0.1252,
   "rates": {
-    "WEMIX": 7.5,
-    "EXDRA1": 14.98,
-    "EXDRA2": 5.91,
-    "EXDRA3": 5.92,
-    "EXDRA4": 3.7
+    "WEMIX": 8.02,
+    "EXDRA1": 15.97,
+    "EXDRA2": 6.32,
+    "EXDRA3": 6.34,
+    "EXDRA4": 3.32
   }
 }
